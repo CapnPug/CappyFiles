@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Windows 11-style Folder Back with tab -->
+  <path d="M6 15C6 11.686 8.686 9 12 9H25L30 14.5H52C55.314 14.5 58 17.186 58 20.5V48C58 51.314 55.314 54 52 54H12C8.686 54 6 51.314 6 48V15Z" fill="#0067C0"/>
+  <!-- Windows 11-style Folder Front -->
+  <path d="M7 23C7 20.239 9.239 18 12 18H52C54.761 18 57 20.239 57 23V48C57 50.761 54.761 53 52 53H12C9.239 53 7 50.761 7 48V23Z" fill="#1E8DF0"/>
+  <!-- Subtle top sheen on folder front -->
+  <path d="M12 18H52C54.761 18 57 20.239 57 23V24.5C57 21.739 54.761 19.5 52 19.5H12C9.239 19.5 7 21.739 7 24.5V23C7 20.239 9.239 18 12 18Z" fill="#5CB4FF" fill-opacity="0.55"/>
+
+  <!-- Pug square-ish chubby fawn head (flat top, wide cheeks) -->
+  <path d="M18 33C18 25.5 23.5 22 32 22C40.5 22 46 25.5 46 33C46 42.5 40.8 47.5 32 47.5C23.2 47.5 18 42.5 18 33Z" fill="#E9C393"/>
+  <!-- Soft forehead highlight -->
+  <ellipse cx="32" cy="27.5" rx="9" ry="4" fill="#F3D6AE" fill-opacity="0.65"/>
+
+  <!-- Signature folded triangular floppy PUG ears (NOT round bear ears) -->
+  <path d="M23.5 22.8C18.5 22.6 15.2 25.5 13.5 30.8C12.8 33.1 13.8 36.2 15.6 36.6C17.4 37 19.2 33.8 20.5 30.2C21.4 27.6 22.4 24.8 23.5 22.8Z" fill="#2B211C"/>
+  <path d="M40.5 22.8C45.5 22.6 48.8 25.5 50.5 30.8C51.2 33.1 50.2 36.2 48.4 36.6C46.6 37 44.8 33.8 43.5 30.2C42.6 27.6 41.6 24.8 40.5 22.8Z" fill="#2B211C"/>
+  <!-- Inner ear crease highlight -->
+  <path d="M20.8 24.5C18.2 25.2 16.5 27.8 15.6 31" stroke="#45362E" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <path d="M43.2 24.5C45.8 25.2 47.5 27.8 48.4 31" stroke="#45362E" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+
+  <!-- Classic pug forehead wrinkles -->
+  <path d="M26 26.2Q32 24.6 38 26.2" stroke="#A6794C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M28 28.8Q32 27.6 36 28.8" stroke="#A6794C" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+
+  <!-- Prominent black/dark-brown pug muzzle mask -->
+  <path d="M23 36.2C23 32.8 27 31.2 32 31.2C37 31.2 41 32.8 41 36.2C41 41.2 37.6 44.5 32 44.5C26.4 44.5 23 41.2 23 36.2Z" fill="#2B211C"/>
+
+  <!-- Dark tear-drop shading around wide-set pug eyes -->
+  <circle cx="24.2" cy="32.8" r="3.9" fill="#3D2F27"/>
+  <circle cx="39.8" cy="32.8" r="3.9" fill="#3D2F27"/>
+  <!-- Big expressive glossy pug eyes -->
+  <circle cx="24.2" cy="32.8" r="3.0" fill="#14100E"/>
+  <circle cx="39.8" cy="32.8" r="3.0" fill="#14100E"/>
+  <circle cx="23.2" cy="31.7" r="1.15" fill="#FFFFFF"/>
+  <circle cx="38.8" cy="31.7" r="1.15" fill="#FFFFFF"/>
+  <circle cx="25.1" cy="33.7" r="0.45" fill="#FFFFFF" fill-opacity="0.8"/>
+  <circle cx="40.7" cy="33.7" r="0.45" fill="#FFFFFF" fill-opacity="0.8"/>
+
+  <!-- Flat wrinkled pug nose -->
+  <path d="M28.6 36.2C28.6 34.9 30.1 34.3 32 34.3C33.9 34.3 35.4 34.9 35.4 36.2C35.4 37.6 33.6 38.6 32 38.6C30.4 38.6 28.6 37.6 28.6 36.2Z" fill="#120E0D"/>
+  <ellipse cx="30.6" cy="36.0" rx="0.8" ry="0.55" fill="#4A3D38"/>
+  <ellipse cx="33.4" cy="36.0" rx="0.8" ry="0.55" fill="#4A3D38"/>
+
+  <!-- Cute side-blep pink pug tongue + classic jowl line -->
+  <path d="M27.6 40.3Q30 42.1 32 40.2Q34 42.1 36.4 40.3" stroke="#120E0D" stroke-width="1.35" stroke-linecap="round" fill="none"/>
+  <path d="M32.4 41.0C32.4 43.2 35.6 43.4 35.6 41.0Z" fill="#F472B6"/>
+</svg>
